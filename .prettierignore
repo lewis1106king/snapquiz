@@ -1,0 +1,10 @@
+.next
+node_modules
+pnpm-lock.yaml
+public/fonts
+src/styles/font.css
+playwright-report
+test-results
+coverage
+docs/*.gif
+docs/*.png
