@@ -1,0 +1,113 @@
+/*
+  찍퀴 디자인 토큰
+  컬러 원본: 토스 TDS (grey / blue / green / red)
+  간격·역할: Geist, Linear의 4px 스케일
+  버튼 채움은 TDS blue700(#1b64da). blue500 위 흰 글자는 대비가 4.5:1에 못 미쳐
+  글자가 올라가는 컨트롤만 한 단계 진하게 썼다.
+  정답·오답 글자도 같은 이유로 500보다 진한 색을 쓴다. tint 배경은 TDS 50 그대로.
+*/
+
+:root {
+  --bg: #ffffff;
+  --bg-subtle: #f2f4f6;
+  --bg-canvas: #f9fafb;
+  --text-primary: #191f28;
+  --text-secondary: #4e5968;
+  --text-tertiary: #6b7684;
+  --border: #e5e8eb;
+  --border-strong: #d1d6db;
+  --brand: #3182f6;
+  --brand-strong: #1b64da;
+  --brand-pressed: #1957c2;
+  --brand-tint: #e8f3ff;
+  --correct: #0a6b40;
+  --correct-tint: #f0faf6;
+  --wrong: #c21f2c;
+  --wrong-tint: #ffeeee;
+  --disabled-bg: #f2f4f6;
+  --disabled-text: #4e5968;
+  --motion-press: 100ms;
+  --motion-state: 180ms;
+  --motion-feedback: 240ms;
+  --motion-page: 260ms;
+  --ease-state: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-page: cubic-bezier(0.04, 0.04, 0.12, 0.96);
+}
+
+@theme inline {
+  --color-page: var(--bg);
+  --color-subtle: var(--bg-subtle);
+  --color-canvas: var(--bg-canvas);
+  --color-ink: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-tertiary: var(--text-tertiary);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-pressed: var(--brand-pressed);
+  --color-brand-tint: var(--brand-tint);
+  --color-correct: var(--correct);
+  --color-correct-tint: var(--correct-tint);
+  --color-wrong: var(--wrong);
+  --color-wrong-tint: var(--wrong-tint);
+  --color-disabled: var(--disabled-bg);
+  --color-disabled-text: var(--disabled-text);
+  --font-sans:
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Noto Sans KR", sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-sheet: 0 -4px 32px rgba(0, 0, 0, 0.12);
+  --shadow-cta: 0 4px 16px rgba(27, 100, 218, 0.22);
+}
+
+@utility text-display {
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@utility text-t1 {
+  font-size: 30px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@utility text-t3 {
+  font-size: 22px;
+  line-height: 31px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+@utility text-t4 {
+  font-size: 20px;
+  line-height: 29px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+@utility text-t5 {
+  font-size: 17px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+@utility text-t6 {
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+}
+
+@utility text-t7 {
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 500;
+}
